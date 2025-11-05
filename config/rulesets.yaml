@@ -1,0 +1,14 @@
+rulesets:
+  all:
+    position_thresholds: true
+    avoid_last_draw: true
+    avoid_recent_draws: 3
+    recency_weighting: true
+    encourage_hot_pairs_top: 50
+
+  conservative:
+    avoid_recent_draws: 5
+    recency_weighting: true
+
+  single_pos1_lt10:
+    position_thresholds_only: [pos1_lt_10]
